@@ -70,9 +70,11 @@ flowchart LR
 
 ## Screenshots
 
-A screenshot of the actual meeting room will be added here after a
-content review (the production screens contain real editorial data,
-so only a checked capture will be published).
+Actual screens of the production system (identifiers and unpublished draft text are blurred):
+
+![Meeting room](meeting-room.png)
+
+![Approval inbox](approval-inbox.png)
 
 ## Status (December 2026)
 
@@ -116,7 +118,7 @@ so only a checked capture will be published).
 ### 状態
 
 実AI会議（企画＋検証）は会議室UIから通しで成功済みで、実務で毎日使っています。
-画面のスクリーンショットは、実データの写り込みを確認したうえで追加予定です。
+画面のスクリーンショットは、IDと未公開原稿をぼかしたうえで追加済みです。
 
 ---
 
